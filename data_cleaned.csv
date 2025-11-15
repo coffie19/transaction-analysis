@@ -1,0 +1,11 @@
+id,date,category,item,price,quantity,city
+1,2025-09-01,Groceries,Milk,1.2,2,Valletta
+2,2025-09-01,Groceries,Bread,1.0,1,Sliema
+3,2025-09-02,Transport,Bus Ticket,2.0,3,Birkirkara
+4,2025-09-03,Coffee,Latte,2.8,1,Valletta
+5,2025-09-03,Groceries,Apples,2.5,1,Sliema
+6,2025-09-04,Utilities,Electricity,35.0,1,Gzira
+7,2025-09-04,Coffee,Espresso,1.5,2,Valletta
+8,2025-09-05,Transport,Ferry,2.5,2,Sliema
+9,2025-09-05,Groceries,Eggs,2.2,1,Birkirkara
+10,2025-09-06,Groceries,Rice,3.4,1,Gzira
